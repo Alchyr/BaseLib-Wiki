@@ -57,7 +57,7 @@ You can save any type of value in a SavedSpireField, but if it not one of the fo
 - `SerializableCard[]`
 - `List<SerializableCard>`
 
-You will need to manually register the type you are saving by calling `ExtendedSaveTypes.RegisterAdditionalSaveType` in your mod's initializer. There are convenience methods that handle a large portion of it. If saving a List or Dictionary, use `ExtendedSaveTypes.RegisterListSaveType`/`RegisterDictionarySaveType.RegisterDictionarySaveType`. For other classes, call `ExtendedSaveTypes.RegisterObjectSaveType`. You will need to register each property/field of the object that needs to be saved by passing `ExtendedSaveTypes.PropertyFunc`/`ExtendedSaveTypes.FieldFunc` to the method.
+You will need to manually register the type you are saving by calling `ExtendedSaveTypes.RegisterAdditionalSaveType` in your mod's initializer. There are convenience methods that handle a large portion of it. If saving a List or Dictionary, use `ExtendedSaveTypes.RegisterListSaveType`/`ExtendedSaveTypes.RegisterDictionarySaveType`. For other classes, call `ExtendedSaveTypes.RegisterObjectSaveType`. You will need to register each property/field of the object that needs to be saved by passing `ExtendedSaveTypes.PropertyFunc`/`ExtendedSaveTypes.FieldFunc` to the method.
 
 ```cs
 //Example save type
